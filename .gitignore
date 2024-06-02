@@ -162,3 +162,10 @@ cython_debug/
 # Ignore dataset directories
 **/dataset/*
 **/Dataset/*
+
+# Ignore models
+**/*.keras
+
+# Ignore config directories
+**/config/*
+**/configs/*
