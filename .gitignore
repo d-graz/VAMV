@@ -169,3 +169,35 @@ cython_debug/
 # Ignore config directories
 **/config/*
 **/configs/*
+
+# LaTeX intermediate files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.pdfsync
+
+# LaTeX editor files
+*~ 
+*.dvi
+*.ps
+*.pdf
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.brf
