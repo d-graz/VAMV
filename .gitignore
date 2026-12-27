@@ -196,6 +196,7 @@ cython_debug/
 *.dvi
 *.ps
 *.pdf
+!docs/Report_IACV.pdf
 *.nav
 *.snm
 *.vrb
